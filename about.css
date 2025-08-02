@@ -1,0 +1,65 @@
+#about-us{
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+#about-us h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #444;
+}
+#about-us p{
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+/* team section  */
+
+.Team{
+    padding: 60px 20px;
+    background-color: #ffafb0;
+    text-align: center;
+}
+
+.Team h3{
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.team-members{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.members{
+    background-color:#e1fcfd;
+    padding: 20px;
+    border-radius: 14px;
+    
+    width: 260px;
+    transition: transform 0.3s ease box-shadow 0.3s ease;
+}
+.members:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0,0.1);
+}
+.members img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.members h3{
+    margin-top: 15px;
+    font-size: 20px;
+    color: #222;
+}
+.members p{
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
